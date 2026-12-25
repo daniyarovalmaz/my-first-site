@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Алмас — обо мне</title>
+<style>
+  :root { --text:#f4f1fb; --muted:#bdb6d6; --gold:#ffcf7a; --teal:#5ee6d0; --violet:#9d7bff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { min-height:100vh; color:var(--text); font:17px/1.7 'Segoe UI',system-ui,sans-serif;
+    background:radial-gradient(circle at 10% 0%,#4b2a8a 0,transparent 42%),
+      radial-gradient(circle at 95% 35%,#0f6b73 0,transparent 40%),
+      radial-gradient(circle at 20% 100%,#7a3357 0,transparent 40%),#0e0a1f;
+    background-attachment:fixed; }
+  main, header, footer { max-width:760px; margin:0 auto; padding:0 20px; }
+  header { padding-top:64px; }
+  h1 { font-size:clamp(2.3rem,8vw,4rem); line-height:1.12; letter-spacing:-.02em;
+    background:linear-gradient(110deg,#fff 20%,var(--gold) 55%,var(--teal)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  header p { color:var(--muted); margin-top:18px; font-size:1.1rem; }
+  nav { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+  nav a { color:var(--text); text-decoration:none; padding:10px 18px; border-radius:999px;
+    background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.04));
+    border:1px solid rgba(255,255,255,.18); box-shadow:0 8px 20px rgba(0,0,0,.35); }
+  section { margin-top:28px; padding:28px; border-radius:22px; position:relative; overflow:hidden;
+    background:linear-gradient(150deg,rgba(255,255,255,.11),rgba(255,255,255,.03));
+    border:1px solid rgba(255,255,255,.14); backdrop-filter:blur(14px);
+    box-shadow:0 24px 50px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.22); }
+  section::before { content:""; position:absolute; top:0; left:8%; right:40%; height:2px;
+    background:linear-gradient(90deg,transparent,var(--gold),transparent); }
+  h2 { font-size:1.5rem; margin-bottom:12px; color:var(--gold); }
+  h3 { color:var(--teal); }
+  p + p { margin-top:10px; }
+  ul { padding-left:20px; }
+  li::marker { color:var(--teal); }
+  .project { margin-top:14px; padding:16px 18px; border-radius:14px; background:rgba(10,6,25,.5);
+    border-left:3px solid var(--violet); box-shadow:0 10px 24px rgba(0,0,0,.3); }
+  .project p { color:var(--muted); }
+  footer { color:var(--muted); padding-top:40px; padding-bottom:32px; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Сегодня учу основы, завтра создаю большое</h1>
+  <p>Я Алмас, студент ТГЭУ и будущий специалист по информационной безопасности.</p>
+  <nav>
+    <a href="#about">О себе</a>
+    <a href="#learn">Чему учусь</a>
+    <a href="#goals">Мои цели</a>
+    <a href="#projects">Мои проекты</a>
+  </nav>
+</header>
+<main>
+  <section id="about">
+    <h2>О себе</h2>
+    <p>Учусь в Ташкентском государственном экономическом университете (ТГЭУ) на факультете ЦЭИТ.</p>
+    <p>Направление: информационная безопасность, бакалавриат, 1 курс.</p>
+  </section>
+  <section id="learn">
+    <h2>Чему учусь</h2>
+    <ul>
+      <li>Основы программирования на C++</li>
+      <li>Создание сайтов с помощью ИИ</li>
+      <li>Точные запросы к ИИ и проверка результата</li>
+      <li>Работа с GitHub</li>
+    </ul>
+  </section>
+  <section id="goals">
+    <h2>Мои цели</h2>
+    <p>Моя большая мечта — работать в Google. Путь туда начинается с крепкой базы, практики и проектов, которые не стыдно показать.</p>
+  </section>
+  <section id="projects">
+    <h2>Мои проекты</h2>
+    <p>Впереди много проектов, и каждый должен быть лучше предыдущего.</p>
+    <div class="project">
+      <h3>Эта страница</h3>
+      <p>Мой первый сайт, сделанный с помощью ИИ.</p>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Алмас</footer>
+</body>
+</html>
